@@ -214,6 +214,5 @@ MIT License.
 Projeto desenvolvido para demonstrar uma solução moderna de educação
 financeira com Inteligência Artificial, UX acessível e foco em impacto
 social.
-
 O objetivo do projeto é criar uma solução acessível, educativa e prática, capaz de ajudar pessoas comuns a tomarem melhores decisões financeiras no dia a dia com apoio da inteligência artificial.
 
