@@ -1,9 +1,9 @@
 # Desafio-educador-financeiro-IA
 Prompt Final ao desafio criativo da DIO sobre Educador Financeiro Inteligente com IA.
 
-#Desafio Criativo: Prototipação do Educador Financeiro Inteligente
+# Desafio Criativo: Prototipação do Educador Financeiro Inteligente
 
-##Passo 1: Papel do Educador Financeiro
+## Passo 1: Papel do Educador Financeiro
 
 Crie a ideia de um **Educador Financeiro Inteligente** voltado para trabalhadores formais, pessoas com pouca educação financeira, idosos e usuários leigos que precisam de orientação simples para organizar melhor o dinheiro.
 
