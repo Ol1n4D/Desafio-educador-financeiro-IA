@@ -1,3 +1,5 @@
+[desafio_criativo_educador_financeiro_inteligente.md](https://github.com/user-attachments/files/30247940/desafio_criativo_educador_financeiro_inteligente.md)
+
 # Desafio-educador-financeiro-IA
 Prompt Final ao desafio criativo da DIO sobre Educador Financeiro Inteligente com IA.
 
